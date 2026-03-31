@@ -1,0 +1,129 @@
+# HTML
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Integration Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>JavaScript Integration Test</h1>
+
+        <!-- Input Section -->
+        <section class="card">
+            <h2>User Form</h2>
+            <input type="text" id="nameInput" placeholder="Enter your name">
+            <input type="number" id="ageInput" placeholder="Enter your age">
+            <button id="submitBtn">Submit</button>
+            <p id="output"></p>
+        </section>
+
+        <!-- Counter Section -->
+        <section class="card">
+            <h2>Counter</h2>
+            <p id="counterValue">0</p>
+            <button id="increaseBtn">Increase</button>
+            <button id=decreaseBtn"">Decrease</button>
+            <button id="resetBtn">Reset</button>
+        </section>
+
+        <!-- To-Do Section -->
+        <section class="card">
+            <h2>To-Do List</h2>
+            <input type="text" id="taskInput" placeholder="Enter a task">
+            <button id="addTaskBtn">Add Task</button>
+            <ul id="taskList"></ul>
+        </section>
+
+        <!-- Theme Section -->
+        <section class="card">
+            <h2>Theme</h2>
+            <button id="themeBtn">Toggle Dark Mode</button>
+        </section>
+
+        <!-- Image Section -->
+        <section class="card">
+            <h2>Image Preview</h2>
+            <input type="text" id="imageUrl" placeholder="Paste image URL">
+            <button id="showImageBtn">Show Image</button>
+            <div class="image-box">
+                <img id="previewImage" src="" alt="Preview">
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+# JavaScript Implementation Tasks
+
+You must create `script.js` and implement the following:
+
+1. When the "Submit" button is clicked, display:
+
+   * "Hello, [name]! You are [age] years old."
+   * Show it inside `#output`.
+
+2. Validate the form:
+
+   * If name is empty, show an alert.
+   * If age is less than 1 or empty, show an alert.
+
+3. Implement the counter:
+
+   * Increase button increments the number.
+   * Decrease button decrements the number.
+   * Reset button sets it back to 0.
+
+4. Change the counter color:
+
+   * Green if value > 0
+   * Red if value < 0
+   * Black if value = 0
+
+5. Implement To-Do List:
+
+   * Add a task when `Add Task` button is clicked.
+   * Append it as a new `<li>` inside `#taskList`.
+
+6. Add delete functionality:
+
+   * Each task should have a Delete button.
+   * Clicking it removes that task.
+
+7. Mark task as completed:
+
+   * Clicking a task text should strike it through.
+
+8. Toggle dark mode:
+
+   * Clicking `Toggle Dark Mode` should add/remove the `dark-mode` class on the body.
+
+9. Show image preview:
+
+   * Take URL from `#imageUrl`.
+   * Set it as the `src` of `#previewImage`.
+   * Make the image visible.
+
+10. Add keyboard interaction:
+
+* Pressing Enter inside the task input should automatically add the task.
+* Pressing Enter inside the name input should trigger submit.
+
+---
+
+# Bonus Questions (Optional)
+
+* Store tasks in localStorage so they remain after refresh.
+* Count total tasks and display the number.
+* Disable the decrease button if counter is already 0.
+* Add a clear all tasks button.
+* Add a live character count for the name input.
